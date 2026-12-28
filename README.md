@@ -72,4 +72,4 @@ The apps have no ads and no tracking. Some functions use online services, such a
 - [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors for places, and [Photon](https://photon.komoot.io) for searching them
 - [Open-Meteo](https://open-meteo.com) for the weather ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 - [Hotspot Keeper](https://github.com/ramparc/Hotspot-Keeper) by ramparc for the idea of holding on to a phone's hotspot
-- [Kotlin](https://kotlinlang.org), [Jetpack Compose](https://developer.android.com/compose), [OkHttp](https://square.github.io/okhttp/), [MediaPipe](https://github.com/google-ai-edge/mediapipe) and [ZXing](https://github.com/zxing/zxing), used in OzO Assist under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+- [Kotlin](https://kotlinlang.org), [Jetpack Compose](https://developer.android.com/compose), [OkHttp](https://github.com/square/okhttp), [MediaPipe](https://github.com/google-ai-edge/mediapipe) and [ZXing](https://github.com/zxing/zxing), used in OzO Assist under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
