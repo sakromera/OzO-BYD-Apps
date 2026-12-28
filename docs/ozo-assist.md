@@ -1,0 +1,83 @@
+# OzO Assist
+
+A voice assistant for the car, in English and Arabic. [Download and install](../README.md#install)
+
+## Set it up
+
+1. **Link to the car:** go to **Settings → Car & System** and tap **Set up the link**. Without it, OzO can't reach the climate, windows and the rest of the car.
+2. **Gemini key:** go to **Settings → Voice & AI → Gemini key**. OzO needs it for questions and conversations. Car commands work without it. You can get a free key from [Google AI Studio](https://aistudio.google.com/apikey), and type it or send it from your phone.
+3. **Internet:** go to **Settings → Phone** if the car should stay on your phone's hotspot. Join the hotspot once in the car's Wi-Fi settings first.
+
+Tap the floating icon or press the voice button on the steering wheel, and talk.
+
+## What you can say
+
+These work without internet:
+
+| Say | What happens |
+|---|---|
+| "Set it to 22 degrees", "Open the driver's window", "Turn on my seat ventilation" | The car does it |
+| "Is everything closed?" | Names every open door, window, sunroof or trunk |
+| "Take me home" | Starts your navigation app |
+| "Find a charger" | Lists the nearest charging stations, in Egypt |
+| "Remind me to buy milk when I get home", "Set a timer for 10 minutes" | OzO says it out loud when it's time |
+| "What song is this?", "Save this song", "Play more like this" | Works on the song that Spotify is playing |
+| "Call Mona" | Calls a favourite contact, or someone from your phone book |
+
+These need the internet and a Gemini key:
+
+| Say | What happens |
+|---|---|
+| "Where is the nearest pharmacy?" | Lists the nearest ones, and takes you to the one you name |
+| "Play Tamally Maak by Amr Diab", "Play something calm" | Finds it on Spotify and plays it |
+| "Will it rain tomorrow?", "Who won the match?" | Looks it up |
+
+You can also ask in Arabic, or mix both languages.
+
+**What it can't do:** move the seats or tilt the mirrors. It can fold the mirrors in Park.
+
+## Settings
+
+| Page | What is there |
+|---|---|
+| **Voice & AI** | Floating icon, steering-wheel button, language, how long OzO listens, Gemini key, offline model |
+| **Home & Garage** | The garage when you get home, smart devices, eWeLink, Home Assistant |
+| **Driving** | Navigation app, Home and Work, open-window warning, cooling a hot cabin |
+| **Phone** | Hotspot, contacts, phone remote |
+| **Shortcuts** | Your own buttons |
+| **Car & System** | Updates, the link to the car, checks |
+
+The search at the top finds every setting. A page turns amber in the list when it needs you.
+
+## The car on your phone
+
+Turn on **Phone remote** under **Settings → Phone** and scan the code with your phone. You can see the battery, tires and where you parked, start the climate, and look around the parked car with its cameras if [OzO Sight](ozo-sight.md) is installed.
+
+- **On the same Wi-Fi or hotspot**, your phone talks to the car directly.
+- **From anywhere**, it goes through a relay on the internet. You can use OzO's relay, [set up your own for free](https://github.com/sakromera/ozo-assist-relay), or turn this off under **Use it from anywhere**. A relay can see what passes through it, as the [privacy policy](../PRIVACY.md#the-phone-remote) explains.
+- **While the car sleeps**, you see its last state, but you can't wake it.
+- **Lost your phone?** Tap **Sign out all phones**.
+
+## Your garage door
+
+OzO works with doors and gates that use [eWeLink](https://ewelink.cc). It asks when you get home and when you start the car there. It never opens or closes the door by itself.
+
+1. Create a free app at [dev.ewelink.cc](https://dev.ewelink.cc) and get an access token there.
+2. In the car, go to **Settings → Home & Garage → eWeLink account** and enter it. A token lasts 30 days, and OzO warns you 5 days before it ends.
+3. On the same page, choose the door under **When I get home** and set your home's position.
+
+If the controller knows whether the door is closed, the popup follows the door: **Open**, then **Stop** while it moves, then **Close**. The same button appears on the car's 360° camera screen. Look before you tap: it also closes while the car is still in the way.
+
+## If something doesn't work
+
+- **"Not connected":** check that Wireless ADB is on, then tap **Set up the link again** under **Car & System**.
+- **OzO doesn't start with the car:** open **Car & System**. It shows whether BYD blocks it and opens BYD's list.
+- **Gemini can't connect:** **Voice & AI → Gemini key** shows the reason Google gives.
+- **An iPhone's hotspot disappears:** iPhones hide it after about 90 seconds. **Phone → iPhone hides its hotspot?** shows how to fix that.
+
+## What OzO won't do
+
+- Open the trunk or fold the mirrors unless the car is in Park.
+- Open windows or the sunroof above 80 km/h without asking you first.
+- Open locks, doors or alarms in your home without your confirmation.
+- Trust old readings: if it doesn't know the gear or speed, it acts as if you were driving.
