@@ -4,7 +4,7 @@ Shows the camera on the side you're turning to while you signal, on the main scr
 
 ## How it works
 
-- The picture appears when you signal and stays until the signal stops.
+- The picture appears when you signal and stays until the signal stops. If you tap the stalk the other way just to cancel, it closes without showing the other side. If you really change sides, it follows after half a second.
 - When the car's own blind-spot warning sees a car beside you, that side's camera opens by itself, even if you don't signal. The border is **amber**, and turns **red** if you signal toward that car. Under **Rules, Safety & System** you can turn that off, or choose from which speed it opens. It needs a car with blind-spot detection, switched on in the car's settings.
 - With the hazard lights on, it shows both sides.
 - It disappears in reverse and whenever BYD's own 360° camera is open, so that it never covers it.
