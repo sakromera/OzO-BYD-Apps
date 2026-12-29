@@ -5,6 +5,7 @@ Shows the camera on the side you're turning to while you signal, on the main scr
 ## How it works
 
 - The picture appears when you signal and stays until the signal stops.
+- When the car's own blind-spot warning sees a car beside you, that side's camera opens by itself, even if you don't signal. The border is **amber**, and turns **red** if you signal toward that car. Under **Rules, Safety & System** you can turn that off, or choose from which speed it opens. It needs a car with blind-spot detection, switched on in the car's settings.
 - With the hazard lights on, it shows both sides.
 - It disappears in reverse and whenever BYD's own 360° camera is open, so that it never covers it.
 - When something is close in front of you at low speed, it shows the front camera by itself. You can turn that off.
@@ -31,4 +32,4 @@ Open **OzO Sight**. The preview on the left shows both screens, and every change
 
 ## Good to know
 
-The picture helps you see more, but it can be late, dark or missing. Always check your mirrors and look over your shoulder.
+The picture helps you see more, but it can be late, dark or missing. A border that isn't amber or red doesn't mean the lane is clear. Always check your mirrors and look over your shoulder.
