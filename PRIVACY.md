@@ -1,6 +1,6 @@
 # Privacy policy for the OzO apps
 
-**In effect since:** December 28, 2026
+**In effect since:** December 29, 2026
 **Covers:** OzO Assist, OzO Sight and OzO Bridge
 
 The apps have no ads, no tracking and no user accounts, and their developer gets no reports about you or your car. The one exception is OzO's relay for the [phone remote](#the-phone-remote), which is off until you turn the remote on.
@@ -45,15 +45,18 @@ Like every website, these services also see the internet address your car uses. 
 ## The phone remote
 
 - **On the same Wi-Fi or over Tailscale,** your phone talks to the car directly.
-- **From anywhere,** everything goes through a relay at Cloudflare. A new installation uses OzO's relay, which the developer runs. You can choose **My own relay** or **Off** instead, under **Settings → Phone → Use it from anywhere**.
+- **From anywhere,** what you see and do goes through a relay at Cloudflare. That's the car's status and location, trips, addresses, contacts, pictures and your commands. A new installation uses OzO's relay, which the developer runs. You can choose **My own relay** or **Off** instead, under **Settings → Phone → Use it from anywhere**.
 
-**What passes through a relay** while your phone is connected: the car's status and location, your recent trips and charges, your Home and Work addresses, your favourite contacts with their numbers, your Home Assistant address and device names, camera pictures you take from the phone, and everything you do or type on the phone, including keys. The connections are encrypted, but the relay itself could read it. The developer doesn't look at it and uses it only to pass it on.
+**What a relay can read** depends on your version of OzO Assist:
 
-**What a relay keeps:** the car's last status and where it was parked, so that your phone can show it while the car sleeps. Also a climate start that you scheduled, and a fingerprint of your phones' sign-in to recognize them.
+- **From 1.3.0 on: nothing of the above, and it can't give commands.** Car and phone encrypt everything with a key that only they know, from the code on the car's screen. The relay still sees their internet addresses, when they are connected, how much they send, and the time of a climate start that you schedule.
+- **Up to 1.2.0,** the connections are encrypted, but the relay itself could read what passes through: the car's status and location, your recent trips and charges, your Home and Work addresses, your favourite contacts with their numbers, your Home Assistant address and device names, camera pictures you take from the phone, and everything you do or type on the phone, including keys. The developer doesn't look at it. Update the app, then scan the new code with each phone.
 
-**To keep it to yourself,** use your own relay, or enter keys and contacts in the car instead of on the phone.
+The page that you see on your phone comes from the relay too. Someone who took over the relay could change that page. With your own relay, only you can.
 
-Choosing **Off** or another relay asks the old relay to delete what it kept, and so does **Sign out all phones**. Turning off **Phone remote** stops new data.
+**What a relay keeps:** the car's last status and where it was parked, so that your phone can show it while the car sleeps. Also a climate start that you scheduled, how often your car and phones used the relay that day, and a fingerprint of their sign-in to recognize them. From 1.3.0 on, the status and the climate start are encrypted there too.
+
+**When it deletes this:** as soon as you choose **Off** or another relay, or tap **Sign out all phones**, while the car is online. Otherwise once the car hasn't connected for 30 days. Turning off **Phone remote** stops new data.
 
 ## Delete everything
 

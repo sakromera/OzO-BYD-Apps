@@ -10,6 +10,8 @@ A voice assistant for the car, in English and Arabic. [Download and install](../
 
 Tap the floating icon or press the voice button on the steering wheel, and talk.
 
+Hold the icon or that button for your **shortcuts wheel**. It opens on the driver's side with up to 6 buttons. Tap one, or slide from the icon to it and let go. You choose the buttons under **Settings → Shortcuts**.
+
 ## What you can say
 
 These work without internet:
@@ -40,11 +42,11 @@ You can also ask in Arabic, or mix both languages.
 
 | Page | What is there |
 |---|---|
-| **Voice & AI** | Floating icon, steering-wheel button, language, how long OzO listens, Gemini key, offline model |
+| **Voice & AI** | Floating icon, steering-wheel button, language, how long OzO listens, what OzO asks first, Gemini key, offline model |
 | **Home & Garage** | The garage when you get home, smart devices, eWeLink, Home Assistant |
 | **Driving** | Navigation app, Home and Work, open-window warning, cooling a hot cabin |
 | **Phone** | Hotspot, contacts, phone remote |
-| **Shortcuts** | Your own buttons |
+| **Shortcuts** | The buttons on the shortcuts wheel and on OzO's main screen, the driver's side |
 | **Car & System** | Updates, the link to the car, checks |
 
 The search at the top finds every setting. A page turns amber in the list when it needs you.
@@ -54,7 +56,7 @@ The search at the top finds every setting. A page turns amber in the list when i
 Turn on **Phone remote** under **Settings → Phone** and scan the code with your phone. You can see the battery, tires and where you parked, start the climate, and look around the parked car with its cameras if [OzO Sight](ozo-sight.md) is installed.
 
 - **On the same Wi-Fi or hotspot**, your phone talks to the car directly.
-- **From anywhere**, it goes through a relay on the internet. You can use OzO's relay, [set up your own for free](https://github.com/sakromera/ozo-assist-relay), or turn this off under **Use it from anywhere**. A relay can see what passes through it, as the [privacy policy](../PRIVACY.md#the-phone-remote) explains.
+- **From anywhere**, it goes through a relay on the internet. You can use OzO's relay, [set up your own for free](https://github.com/sakromera/ozo-assist-relay), or turn this off under **Use it from anywhere**. From version 1.3.0 on, car and phone encrypt what they send, so that a relay can't read it. The [privacy policy](../PRIVACY.md#the-phone-remote) explains the details.
 - **While the car sleeps**, you see its last state, but you can't wake it.
 - **Lost your phone?** Tap **Sign out all phones**.
 
@@ -68,6 +70,8 @@ OzO works with doors and gates that use [eWeLink](https://ewelink.cc). It asks w
 
 If the controller knows whether the door is closed, the popup follows the door: **Open**, then **Stop** while it moves, then **Close**. The same button appears on the car's 360° camera screen. Look before you tap: it also closes while the car is still in the way.
 
+You can also say "open the garage", or tap a button you made for it. If the popup has **Stop** for your door, it opens at once at home, and OzO asks you to confirm anywhere else. For other doors, it asks everywhere. You can change that under **Settings → Voice & AI → Confirm first**. OzO still asks if you say more than just that. Closing never needs a confirmation.
+
 ## If something doesn't work
 
 - **"Not connected":** check that Wireless ADB is on, then tap **Set up the link again** under **Car & System**.
@@ -79,5 +83,5 @@ If the controller knows whether the door is closed, the popup follows the door: 
 
 - Open the trunk or fold the mirrors unless the car is in Park.
 - Open windows or the sunroof above 80 km/h without asking you first.
-- Open locks, doors or alarms in your home without your confirmation.
+- Open locks, doors or alarms in your home without your confirmation. For your garage door and the trunk, you choose when OzO asks.
 - Trust old readings: if it doesn't know the gear or speed, it acts as if you were driving.
