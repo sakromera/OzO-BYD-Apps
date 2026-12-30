@@ -1,11 +1,11 @@
 # Privacy policy for the OzO apps
 
-**In effect since:** December 29, 2026
+**In effect since:** December 30, 2026
 **Covers:** OzO Assist, OzO Sight and OzO Bridge
 
 The apps have no ads, no tracking and no user accounts, and their developer gets no reports about you or your car. The one exception is OzO's relay for the [phone remote](#the-phone-remote), which is off until you turn the remote on.
 
-Your settings, trips and reminders are stored only in the car. Keys and passwords that you enter are stored there encrypted.
+Your settings, trips and reminders are stored only in the car, and the keys and passwords that you enter are encrypted there. If you use the phone remote, [your phone keeps some of it](#the-phone-remote), too.
 
 ## What leaves the car
 
@@ -57,6 +57,8 @@ The page that you see on your phone comes from the relay too. Someone who took o
 **What a relay keeps:** the car's last status and where it was parked, so that your phone can show it while the car sleeps. Also a climate start that you scheduled, how often your car and phones used the relay that day, and a fingerprint of their sign-in to recognize them. From 1.3.0 on, the status and the climate start are encrypted there too.
 
 **When it deletes this:** as soon as you choose **Off** or another relay, or tap **Sign out all phones**, while the car is online. Otherwise once the car hasn't connected for 30 days. Turning off **Phone remote** stops new data.
+
+**What your phone keeps:** what the car told it last, so that the page shows it at once, even without signal. That's the car's status, where it was parked, your latest trips and charges, your shortcuts, and the names of your smart devices. The phone deletes this when you tap **Sign out this phone** on it. After **Sign out all phones** in the car, each phone deletes it the next time it opens the page with signal.
 
 ## Delete everything
 
