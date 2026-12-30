@@ -43,6 +43,7 @@ When there is one, tap **Update** in Park. The app downloads it, closes and open
 1. **Give BYD its own apps back.** If you turned off BYD's voice assistant or Media Center in OzO Assist, turn them on again there first. They are **Wheel button opens only OzO** under **Voice & AI**, and **Turn off BYD's Media Center** under **Car & System**.
 2. **Uninstall the apps** like any other, then restart the car's screen.
 3. **Delete what stays behind.** In the car's file manager, delete the folders **OzOAssist**, **OzOSight** and **Pictures/OzOAssist**, if they are there. The last one holds pictures from the car's cameras that you took by voice.
+4. **Let the car dim its screens again.** Only if you have used **Brightness** under **Screens**: set BYD's own sliders for the main screen and the instrument cluster once in bright daylight and once in the dark.
 
 OzO Bridge also turns off BYD's own map on the driver's display, because it covers Kinex. To get it back, connect a computer to the car over ADB and run `adb shell pm enable com.byd.launchermap`.
 

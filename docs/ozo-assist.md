@@ -20,6 +20,7 @@ These work without internet:
 |---|---|
 | "Set it to 22 degrees", "Open the driver's window", "Turn on my seat ventilation" | The car does it |
 | "Is everything closed?" | Names every open door, window, sunroof or trunk |
+| "Dark mode", "Make the screen brighter" | Changes the car's screens |
 | "Take me home" | Starts your navigation app |
 | "Find a charger" | Lists the nearest charging stations, in Egypt |
 | "Remind me to buy milk when I get home", "Set a timer for 10 minutes" | OzO says it out loud when it's time |
@@ -45,6 +46,7 @@ You can also ask in Arabic, or mix both languages.
 | **Voice & AI** | Floating icon, steering-wheel button, language, how long OzO listens, what OzO asks first, Gemini key, offline model |
 | **Home & Garage** | The garage when you get home, smart devices, eWeLink, Home Assistant |
 | **Driving** | Navigation app, Home and Work, open-window warning, cooling a hot cabin |
+| **Screens** | Light or dark, and one brightness for the main screen and the instrument cluster |
 | **Phone** | Hotspot, contacts, phone remote |
 | **Shortcuts** | The buttons on the shortcuts wheel and on OzO's main screen, the driver's side |
 | **Car & System** | Updates, the link to the car, tire pressure in psi or bar, checks |
@@ -82,6 +84,15 @@ OzO works with doors and gates that use [eWeLink](https://ewelink.cc). It asks w
 If the controller knows whether the door is closed, the popup follows the door: **Open**, then **Stop** while it moves, then **Close**. The same button appears on the car's 360° camera screen. Look before you tap: it also closes while the car is still in the way.
 
 You can also say "open the garage", or tap a button you made for it. If the popup has **Stop** for your door, it opens at once at home, and OzO asks you to confirm anywhere else. For other doors, it asks everywhere. You can change that under **Settings → Voice & AI → Confirm first**. OzO still asks if you say more than just that. Closing never needs a confirmation.
+
+## The car's screens
+
+**Settings → Screens** has the main screen and the instrument cluster in one place:
+
+- **Light or dark** is for both screens. Automatic is light by day and dark at night. There is also a button for it, which you can add under **Shortcuts**.
+- **Brightness** is one slider for both screens. Set it once in light mode and once in dark mode, and they keep it, even under a bridge, where the car itself would dim them.
+
+The instrument cluster can still dip for a moment under the first bridge of the day.
 
 ## If something doesn't work
 
