@@ -47,17 +47,28 @@ You can also ask in Arabic, or mix both languages.
 | **Driving** | Navigation app, Home and Work, open-window warning, cooling a hot cabin |
 | **Phone** | Hotspot, contacts, phone remote |
 | **Shortcuts** | The buttons on the shortcuts wheel and on OzO's main screen, the driver's side |
-| **Car & System** | Updates, the link to the car, checks |
+| **Car & System** | Updates, the link to the car, tire pressure in psi or bar, checks |
 
 The search at the top finds every setting. A page turns amber in the list when it needs you.
 
 ## The car on your phone
 
-Turn on **Phone remote** under **Settings → Phone** and scan the code with your phone. You can see the battery, tires and where you parked, start the climate, and look around the parked car with its cameras if [OzO Sight](ozo-sight.md) is installed.
+Turn on **Phone remote** under **Settings → Phone** and scan the code with your phone. One screen, in English or Arabic, shows the battery and what needs you, such as an open window. Below are the things you do most:
+
+- Cool the car down or warm it up before you get in
+- Find where you parked, or look around the car with its cameras if [OzO Sight](ozo-sight.md) is installed
+- Send a place to the car's navigation
+- Close or open the windows and the roof, and check the tires
+- Use your smart home, the music and your own shortcuts
+- Ask OzO something
+
+Tap a tile for more. A button tells you when the car has done it, or why it couldn't.
+
+How your phone reaches the car:
 
 - **On the same Wi-Fi or hotspot**, your phone talks to the car directly.
 - **From anywhere**, it goes through a relay on the internet. You can use OzO's relay, [set up your own for free](https://github.com/sakromera/ozo-assist-relay), or turn this off under **Use it from anywhere**. From version 1.3.0 on, car and phone encrypt what they send, so that a relay can't read it. The [privacy policy](../PRIVACY.md#the-phone-remote) explains the details.
-- **While the car sleeps**, you see its last state, but you can't wake it.
+- **While the car sleeps**, you see where it is and how you left it, but you can't wake it.
 - **Lost your phone?** Tap **Sign out all phones**.
 
 ## Your garage door
