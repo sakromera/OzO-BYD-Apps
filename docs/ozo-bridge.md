@@ -13,7 +13,7 @@ You need Kinex and the Spotify app in the car. OzO Bridge was tested with Kinex 
 
 ## Set it up
 
-1. Open **OzO Bridge** once. It should say **OzO Bridge is running**.
+1. Open **OzO Bridge** once. It should say **OzO Bridge is running**. Its screen is light or dark like the car, or as you choose below the bookmarks.
 2. In Kinex, tap **⌄** on the media card and choose **OzO Bridge**, not **Spotify**.
 
 After the car was off, the card shows your last song, paused. Tap play to go on.

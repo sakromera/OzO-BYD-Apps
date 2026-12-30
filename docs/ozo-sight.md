@@ -12,14 +12,14 @@ Shows the camera on the side you're turning to while you signal, on the main scr
 
 ## Settings
 
-Open **OzO Sight**. The preview on the left shows both screens, and every change is saved at once.
+Open **OzO Sight**. The preview on the left shows both screens, and every change is saved at once. The settings are light or dark like the car, or as you choose under **Appearance & Glow**.
 
 | Card | What is there |
 |---|---|
 | **Screens & Layout** | Which screens to use, shape, size and position. Drag the picture in the preview to move it. |
 | **Left / Right Turn Camera** | Which camera and angle to show, zoom and mirroring |
 | **Hazard Lights Camera** | What to show with the hazard lights on |
-| **Appearance & Glow** | Colors, arrows, brightness |
+| **Appearance & Glow** | Colors, arrows, brightness, light or dark settings |
 | **Rules, Safety & System** | From which speed it shows, night mode, language, backup, updates |
 
 **Try it while parked:** tap **Test Left** or **Test Right** below the preview.

@@ -90,6 +90,7 @@ You can also say "open the garage", or tap a button you made for it. If the popu
 **Settings → Screens** has the main screen and the instrument cluster in one place:
 
 - **Light or dark** is for both screens. Automatic is light by day and dark at night. There is also a button for it, which you can add under **Shortcuts**.
+- **OzO light or dark** is for OzO Assist alone. Automatic is like the car.
 - **Brightness** is one slider for both screens. Set it once in light mode and once in dark mode, and they keep it, even under a bridge, where the car itself would dim them.
 
 The instrument cluster can still dip for a moment under the first bridge of the day.
