@@ -49,16 +49,18 @@ Like every website, these services also see the internet address your car uses. 
 
 **What a relay can read** depends on your version of OzO Assist:
 
-- **From 1.3.0 on: nothing of the above, and it can't give commands.** Car and phone encrypt everything with a key that only they know, from the code on the car's screen. The relay still sees their internet addresses, when they are connected, how much they send, and the time of a climate start that you schedule.
+- **From 1.3.0 on: nothing of the above, and it can't give commands.** Car and phone encrypt everything with a key that only they know, from the code on the car's screen. The relay still sees their internet addresses, when they are connected, how much they send, the time of a climate start that you schedule, and when it passes on a notification.
 - **Up to 1.2.0,** the connections are encrypted, but the relay itself could read what passes through: the car's status and location, your recent trips and charges, your Home and Work addresses, your favourite contacts with their numbers, your Home Assistant address and device names, camera pictures you take from the phone, and everything you do or type on the phone, including keys. The developer doesn't look at it. Update the app, then scan the new code with each phone.
 
 The page that you see on your phone comes from the relay too. Someone who took over the relay could change that page. With your own relay, only you can.
 
-**What a relay keeps:** the car's last status and where it was parked, so that your phone can show it while the car sleeps. Also a climate start that you scheduled, how often your car and phones used the relay that day, and a fingerprint of their sign-in to recognize them. From 1.3.0 on, the status and the climate start are encrypted there too.
+**What a relay keeps:** the car's last status and where it was parked, so that your phone can show it while the car sleeps. Also a climate start that you scheduled, a place that you sent to the sleeping car, how often your car and phones used the relay that day, and a fingerprint of their sign-in to recognize them. From 1.3.0 on, all but the last two are encrypted there too.
 
-**When it deletes this:** as soon as you choose **Off** or another relay, or tap **Sign out all phones**, while the car is online. Otherwise once the car hasn't connected for 30 days. Turning off **Phone remote** stops new data.
+**Notifications** are off until you turn them on in the page on your phone. The relay then also keeps the address that your phone's browser gives it for them, and while the car is parked, the note that you get when you leave. A notification reaches your phone through the company behind its browser: Apple, Google, Microsoft or Mozilla. They see that your phone gets one, and when, but they can't read it, and neither can the relay. The car encrypts it for your phone.
 
-**What your phone keeps:** what the car told it last, so that the page shows it at once, even without signal. That's the car's status, where it was parked, your latest trips and charges, your shortcuts, and the names of your smart devices. The phone deletes this when you tap **Sign out this phone** on it. After **Sign out all phones** in the car, each phone deletes it the next time it opens the page with signal.
+**When it deletes this:** as soon as you choose **Off** or another relay, or tap **Sign out all phones**, while the car is online. Otherwise once the car hasn't connected for 30 days. A place goes earlier: a day after the car got it, or after 7 days if it didn't. A phone's address goes when you turn off its notifications or tap **Sign out this phone** on it. Turning off **Phone remote** stops new data.
+
+**What your phone keeps:** what the car told it last, so that the page shows it at once, even without signal. That's the car's status, where it was parked, your latest trips and charges, your shortcuts, and the names of your smart devices. The phone deletes this when you tap **Sign out this phone** on it. On an iPhone, also remove OzO from the home screen then, because its icon holds the key to your car. After **Sign out all phones** in the car, each phone deletes it the next time it opens the page with signal.
 
 ## Delete everything
 

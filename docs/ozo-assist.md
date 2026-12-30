@@ -60,8 +60,8 @@ Turn on **Phone remote** under **Settings → Phone** and scan the code with you
 - Cool the car down or warm it up before you get in
 - Find where you parked, or look around the car with its cameras if [OzO Sight](ozo-sight.md) is installed
 - Send a place to the car's navigation
-- Close or open the windows and the roof, and check the tires
-- Use your smart home, the music and your own shortcuts
+- Close or open the windows and the roof, lock or unlock the doors, and check the tires
+- Use your smart home, the music and your own shortcuts. Before a shortcut opens a door, such as your garage, the phone asks you
 - Ask OzO something
 
 Tap a tile for more. A button tells you when the car has done it, or why it couldn't.
@@ -70,8 +70,31 @@ How your phone reaches the car:
 
 - **On the same Wi-Fi or hotspot**, your phone talks to the car directly.
 - **From anywhere**, it goes through a relay on the internet. You can use OzO's relay, [set up your own for free](https://github.com/sakromera/ozo-assist-relay), or turn this off under **Use it from anywhere**. From version 1.3.0 on, car and phone encrypt what they send, so that a relay can't read it. The [privacy policy](../PRIVACY.md#the-phone-remote) explains the details.
-- **While the car sleeps**, you see where it is and how you left it, but you can't wake it.
+- **While the car sleeps**, you see where it is and how you left it. You can also send a place, which opens in the car as soon as you switch it on. You can't wake the car, unless you let it stay within reach (see below).
 - **Lost your phone?** Tap **Sign out all phones**.
+
+### Reach the car while it's off
+
+Turn on **Reach the car while it's off** under **Settings → Phone**, in the car or on your phone. When you park on your home Wi-Fi, your phone can then still:
+
+- See the battery, whether the car is locked, and how the charging goes. It also tells you when charging has finished or stopped
+- Lock or unlock the doors. This acts like the lock button inside the car: it locks or unlocks all four doors, without folding the mirrors or closing open windows
+- Look around with the car's cameras, if [OzO Sight](ozo-sight.md) is installed. For that and for the doors, OzO wakes the car for a minute
+- Open the garage and use your smart home, because the car is still online
+
+Windows, roof and climate don't work while the car is off. The car doesn't allow that.
+
+It lasts for up to a day. It ends earlier if the car loses the Wi-Fi for 5 minutes, or if its small 12 V battery gets low. The cameras need a function that BYD cars with Sentry Mode have. This is new, and so far tested on one car only.
+
+### Notifications
+
+Your phone can tell you when you've left something open: "Rear right window is open. Parked at 14:11, battery 78%." It also tells you if a tire is losing air, or if the battery is low at home and the car isn't plugged in. The note comes about two minutes after you switch off, if the car was online then. It says how things were at that moment. Doors and the trunk aren't part of it, because they often close only after that, and if your car closes its windows when you lock it, the note reminds you of that. If you let the car stay within reach while it's off, the note says how you really left it, also if it isn't locked.
+
+1. Scan the code for **Anywhere**. Notifications don't come over the car's own Wi-Fi.
+2. On an iPhone, the page has to be on your home screen. Tap **Show me** on the page and follow the steps.
+3. Tap **Turn on** on the page, or under its settings.
+
+Choose under **Settings → Phone → Tell me when I leave** whether you want this only if needed, always or never.
 
 ## Your garage door
 
@@ -104,7 +127,7 @@ The instrument cluster can still dip for a moment under the first bridge of the 
 
 ## What OzO won't do
 
-- Open the trunk or fold the mirrors unless the car is in Park.
+- Open the trunk, lock or unlock the doors, or fold the mirrors unless the car is in Park.
 - Open windows or the sunroof above 80 km/h without asking you first.
 - Open locks, doors or alarms in your home without your confirmation. For your garage door and the trunk, you choose when OzO asks.
 - Trust old readings: if it doesn't know the gear or speed, it acts as if you were driving.
