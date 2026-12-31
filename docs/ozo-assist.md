@@ -18,7 +18,7 @@ These work without internet:
 
 | Say | What happens |
 |---|---|
-| "Set it to 22 degrees", "Open the driver's window", "Turn on my seat ventilation" | The car does it |
+| "Set it to 22 degrees", "Open the driver's window 35%", "Turn on my seat ventilation" | The car does it |
 | "Is everything closed?" | Names every open door, window, sunroof or trunk |
 | "Dark mode", "Make the screen brighter" | Changes the car's screens |
 | "Take me home" | Starts your navigation app |
@@ -45,7 +45,7 @@ You can also ask in Arabic, or mix both languages.
 |---|---|
 | **Voice & AI** | Floating icon, steering-wheel button, language, how long OzO listens, what OzO asks first, Gemini key, offline model |
 | **Home & Garage** | The garage when you get home, smart devices, eWeLink, Home Assistant |
-| **Driving** | Navigation app, Home and Work, open-window warning, cooling a hot cabin |
+| **Driving** | Navigation app, Home and Work, open-window warning, cooling a hot cabin, closing/venting windows with the keyfob |
 | **Screens** | Light or dark, and one brightness for the main screen and the instrument cluster |
 | **Phone** | Hotspot, contacts, phone remote |
 | **Shortcuts** | The buttons on the shortcuts wheel and on OzO's main screen, the driver's side |
@@ -58,9 +58,9 @@ The search at the top finds every setting. A page turns amber in the list when i
 Turn on **Phone remote** under **Settings → Phone** and scan the code with your phone. One screen, in English or Arabic, shows the battery and what needs you, such as an open window. Below are the things you do most:
 
 - Cool the car down or warm it up before you get in
-- Find where you parked, or look around the car with its cameras if [OzO Sight](ozo-sight.md) is installed
+- Find where you parked, or look around the car live with its 4 cameras (all 4 at once, or front, rear, left or right) if [OzO Sight](ozo-sight.md) is installed
 - Send a place to the car's navigation
-- Close or open the windows and the roof, lock or unlock the doors, and check the tires
+- Close or open the windows and the roof (including exact 25% / 50% / 75% targets), lock or unlock the doors, fold or unfold the mirrors, and check the tires and 12 V battery
 - Use your smart home, the music and your own shortcuts. Before a shortcut opens a door, such as your garage, the phone asks you
 - Ask OzO something
 
@@ -77,14 +77,14 @@ How your phone reaches the car:
 
 Turn on **Reach the car while it's off** under **Settings → Phone**, in the car or on your phone. When you park on your home Wi-Fi, your phone can then still:
 
-- See the battery, whether the car is locked, and how the charging goes. It also tells you when charging has finished or stopped
-- Lock or unlock the doors. This acts like the lock button inside the car: it locks or unlocks all four doors, without folding the mirrors or closing open windows
-- Look around with the car's cameras, if [OzO Sight](ozo-sight.md) is installed. For that and for the doors, OzO wakes the car for a minute
+- See the battery, 12 V voltage, remaining standby time, whether the car is locked and the mirrors are folded, and how charging goes. It also tells you when charging has finished or stopped
+- Lock or unlock the doors, and fold or unfold the mirrors (with an option to fold mirrors automatically whenever you lock from your phone)
+- Look around live with the car's 4 cameras (all 4 at once, or front, rear, left or right), if [OzO Sight](ozo-sight.md) is installed. For that, the doors and the mirrors, OzO wakes the car for a minute at a time
 - Open the garage and use your smart home, because the car is still online
 
-Windows, roof and climate don't work while the car is off. The car doesn't allow that.
+Windows, roof and climate don't work from OzO while the car is off — BYD's body controller only moves them when the car is on, from the keyfob (hold Lock / Unlock), or via BYD's official app.
 
-It lasts for up to a day. It ends earlier if the car loses the Wi-Fi for 5 minutes, or if its small 12 V battery gets low. The cameras need a function that BYD cars with Sentry Mode have. This is new, and so far tested on one car only.
+It lasts for up to 24 hours (surviving BYD's silent overnight maintenance restarts). It ends earlier if the car loses the Wi-Fi for 5 minutes, or if its 12 V battery gets low. The cameras, doors and mirrors while off need a car with BYD Sentry Mode.
 
 ### Notifications
 

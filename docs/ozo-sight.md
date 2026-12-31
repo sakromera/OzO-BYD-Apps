@@ -9,6 +9,7 @@ Shows the camera on the side you're turning to while you signal, on the main scr
 - With the hazard lights on, it shows both sides.
 - It disappears in reverse and whenever BYD's own 360° camera is open, so that it never covers it.
 - When something is close in front of you at low speed, it shows the front camera by itself. You can turn that off.
+- When paired with [OzO Assist](ozo-assist.md), it also feeds live surround-camera snapshots and 1-minute live video streams to your phone while parked.
 
 ## Settings
 
