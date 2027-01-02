@@ -1,7 +1,7 @@
 # Privacy policy for the OzO apps
 
-**In effect since:** December 30, 2026
-**Covers:** OzO Assist, OzO Sight and OzO Bridge
+**In effect since:** January 2, 2027
+**Covers:** OzO Assist, OzO Sight, OzO Cluster and OzO Bridge
 
 The apps have no ads, no tracking and no user accounts, and their developer gets no reports about you or your car. The one exception is OzO's relay for the [phone remote](#the-phone-remote), which is off until you turn the remote on.
 
@@ -9,7 +9,7 @@ Your settings, trips and reminders are stored only in the car, and the keys and 
 
 ## What leaves the car
 
-**All three apps**
+**All apps**
 
 | Service | When | What it gets |
 |---|---|---|
@@ -35,6 +35,8 @@ Your settings, trips and reminders are stored only in the car, and the keys and 
 | Service | When | What it gets |
 |---|---|---|
 | Spotify's picture server | When a song's cover is missing | A request for that cover |
+
+**OzO Cluster** sends nothing else.
 
 **OzO Sight** sends nothing else, and it doesn't record anything. OzO Assist can take a picture with the car's cameras through it, but only when you ask. By voice, the picture is saved in the car. From the phone remote, it goes to your phone.
 

@@ -6,7 +6,8 @@ Free apps for the screen of BYD cars with DiLink 5.
 |---|---|---|
 | **[OzO Assist](docs/ozo-assist.md)** | A voice assistant in English and Arabic for the climate, windows, navigation, Spotify, calls, reminders and your garage door. You can also reach the car from your phone. | [Download](https://github.com/sakromera/OzO-BYD-Apps/releases/latest/download/OzOAssist.apk) (31 MB) |
 | **[OzO Sight](docs/ozo-sight.md)** | Shows the side camera on the main screen and behind the steering wheel while you signal. | [Download](https://github.com/sakromera/OzO-BYD-Apps/releases/latest/download/OzOSight.apk) |
-| **[OzO Bridge](docs/ozo-bridge.md)** | Makes Spotify and the driver's display work with [Kinex](https://kinex.lexwah.com). | [Download](https://github.com/sakromera/OzO-BYD-Apps/releases/latest/download/OzOBridge.apk) |
+| **[OzO Cluster](docs/ozo-cluster.md)** | Brings [Kinex](https://kinex.lexwah.com) back on the driver's display whenever the car starts. | [Download](https://github.com/sakromera/OzO-BYD-Apps/releases/latest/download/OzOCluster.apk) |
+| **[OzO Bridge](docs/ozo-bridge.md)** | Does the same, and helps with Spotify in an older Kinex. [Which one do I need?](docs/ozo-cluster.md#ozo-cluster-or-ozo-bridge) | [Download](https://github.com/sakromera/OzO-BYD-Apps/releases/latest/download/OzOBridge.apk) |
 
 Each app works without the others. **[All versions](https://github.com/sakromera/OzO-BYD-Apps/releases)** stay available, with what changed in each.
 
@@ -32,6 +33,7 @@ Each app looks for a new version when you open its settings, and has a **Check f
 |---|---|
 | OzO Assist | **Settings → Car & System** |
 | OzO Sight | **Rules, Safety & System**, at the bottom |
+| OzO Cluster | On its screen |
 | OzO Bridge | At the bottom of its screen |
 
 When there is one, tap **Update** in Park. The app downloads it, closes and opens again as the new version. Your settings stay.
@@ -45,7 +47,7 @@ When there is one, tap **Update** in Park. The app downloads it, closes and open
 3. **Delete what stays behind.** In the car's file manager, delete the folders **OzOAssist**, **OzOSight** and **Pictures/OzOAssist**, if they are there. The last one holds pictures from the car's cameras that you took by voice.
 4. **Let the car dim its screens again.** Only if you have used **Brightness** under **Screens**: set BYD's own sliders for the main screen and the instrument cluster once in bright daylight and once in the dark.
 
-OzO Bridge also turns off BYD's own map on the driver's display, because it covers Kinex. To get it back, connect a computer to the car over ADB and run `adb shell pm enable com.byd.launchermap`.
+OzO Cluster and OzO Bridge also turn off BYD's own map on the driver's display, because it covers Kinex. To get it back, connect a computer to the car over ADB and run `adb shell pm enable com.byd.launchermap`.
 
 ## Get help
 
